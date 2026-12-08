@@ -6,7 +6,6 @@
 [![Project Page](https://img.shields.io/badge/Project-Page-0F9F8F)](https://seoul-drive-model.github.io/)
 [![PDF](https://img.shields.io/badge/Paper-PDF-4B575E)](https://seoul-drive-model.github.io/static/paper/seoul_drive_model.pdf)
 [![SWM1](https://img.shields.io/badge/Seoul%20World%20Model-SWM1-5B6CFF)](https://seoul-world-model.github.io/)
-[![SWM2](https://img.shields.io/badge/Seoul%20World%20Model%202-SWM2-5B6CFF)](https://seoul-world-model-2.github.io/)
 
 [Hyunwook Choi](https://eenrue.github.io/)<sup>1\*‡</sup>,
 [Jungho Lee](https://jho-yonsei.github.io/)<sup>2\*</sup>,
