@@ -24,8 +24,8 @@
 
 </div>
 
-<p align="center"><a href="https://seoul-drive-model.github.io/static/videos/demo.mp4"><img src="assets/sdm_demo_thumb.jpg" alt="Seoul Drive Model demo video" width="100%"></a><br>
-<sub>Click to play the demo video (3 min) &nbsp;·&nbsp; file in this repository: <a href="assets/sdm_demo.mp4">assets/sdm_demo.mp4</a></sub></p>
+<p align="center"><a href="https://seoul-drive-model.github.io/static/videos/demo.mp4"><img src="assets/sdm_preview.webp" alt="Seoul Drive Model demo (opening)" width="100%"></a><br>
+<sub>The opening of the demo &nbsp;·&nbsp; click for the full video (3 min) &nbsp;·&nbsp; file in this repository: <a href="assets/sdm_demo.mp4">assets/sdm_demo.mp4</a></sub></p>
 
 What if a world model could simulate any driving scenario in a real city, with real traffic? Seoul Drive Model (SDM) is a programmable driving world model grounded in the real streets and traffic of Seoul. By combining agentic traffic simulation with video generation, SDM lets you play out open-ended what-if scenarios and experience them from any vehicle, at any time. See the [project page](https://seoul-drive-model.github.io/) for results and the [paper](https://arxiv.org/abs/2612.11222) for details.
 
