@@ -4,7 +4,8 @@
 ### Turning Real-World Streets into Programmable Driving Worlds
 
 [![Project Page](https://img.shields.io/badge/Project-Page-0F9F8F)](https://seoul-drive-model.github.io/)
-[![PDF](https://img.shields.io/badge/Paper-PDF-4B575E)](https://seoul-drive-model.github.io/static/paper/seoul_drive_model.pdf)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.11222-b31b1b)](https://arxiv.org/abs/2612.11222)
+[![PDF](https://img.shields.io/badge/Paper-PDF-4B575E)](https://arxiv.org/pdf/2612.11222)
 [![SWM1](https://img.shields.io/badge/Seoul%20World%20Model-SWM1-5B6CFF)](https://seoul-world-model.github.io/)
 
 [Hyunwook Choi](https://eenrue.github.io/)<sup>1\*‡</sup>,
@@ -23,11 +24,14 @@
 
 </div>
 
-What if a world model could simulate any driving scenario in a real city, with real traffic? Seoul Drive Model (SDM) is a programmable driving world model grounded in the real streets and traffic of Seoul. By combining agentic traffic simulation with video generation, SDM lets you play out open-ended what-if scenarios and experience them from any vehicle, at any time. See the [project page](https://seoul-drive-model.github.io/) for results and the [paper](https://seoul-drive-model.github.io/static/paper/seoul_drive_model.pdf) for details.
+<p align="center"><a href="https://seoul-drive-model.github.io/static/videos/demo.mp4"><img src="assets/sdm_demo_thumb.jpg" alt="Seoul Drive Model demo video" width="100%"></a><br>
+<sub>Click to play the demo video (3 min) &nbsp;·&nbsp; file in this repository: <a href="assets/sdm_demo.mp4">assets/sdm_demo.mp4</a></sub></p>
+
+What if a world model could simulate any driving scenario in a real city, with real traffic? Seoul Drive Model (SDM) is a programmable driving world model grounded in the real streets and traffic of Seoul. By combining agentic traffic simulation with video generation, SDM lets you play out open-ended what-if scenarios and experience them from any vehicle, at any time. See the [project page](https://seoul-drive-model.github.io/) for results and the [paper](https://arxiv.org/abs/2612.11222) for details.
 
 ## News
 
-- **2026.12** — The [project page](https://seoul-drive-model.github.io/) and the [paper](https://seoul-drive-model.github.io/static/paper/seoul_drive_model.pdf) are available.
+- **2026.12** — The paper is available on [arXiv](https://arxiv.org/abs/2612.11222), and the [project page](https://seoul-drive-model.github.io/) is live.
 
 ## Code and models
 
