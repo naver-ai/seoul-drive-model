@@ -11,7 +11,7 @@
 [Jungho Lee](https://jho-yonsei.github.io/)<sup>2\*</sup>,
 [Hyunsung Kim](https://scholar.google.com/citations?user=8wSdx3UAAAAJ)<sup>1</sup>,
 [Dahyun Chung](https://dhyun22.github.io/)<sup>1</sup>,
-[Geon Yeong Park](https://geonyeong-park.github.io/)<sup>1</sup>,
+[Geon Yeong Park](https://geonyeong-park.github.io/)<sup>1</sup>,<br>
 [Seungryong Kim](https://cvlab.kaist.ac.kr/)<sup>1</sup>,
 [Jin-Hwa Kim](https://wityworks.com/)<sup>2,3†</sup>,
 [Dongyoon Han](https://sites.google.com/site/dyhan0920/)<sup>2,3†</sup>,
